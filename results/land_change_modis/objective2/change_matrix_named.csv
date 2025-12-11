@@ -1,0 +1,73 @@
+lulc2001,lulc2020,pixel_count,lulc2001_name,lulc2020_name
+9,9,135356,Savannas,Savannas
+10,10,69578,Grasslands,Grasslands
+8,8,11738,Woody Savannas,Woody Savannas
+4,4,10859,Deciduous Broadleaf Forest,Deciduous Broadleaf Forest
+4,9,10835,Deciduous Broadleaf Forest,Savannas
+8,9,9800,Woody Savannas,Savannas
+9,10,7311,Savannas,Grasslands
+5,9,5578,Mixed Forest,Savannas
+5,5,4097,Mixed Forest,Mixed Forest
+9,4,3239,Savannas,Deciduous Broadleaf Forest
+2,2,3235,Evergreen Broadleaf Forest,Evergreen Broadleaf Forest
+10,9,2846,Grasslands,Savannas
+8,5,2625,Woody Savannas,Mixed Forest
+9,5,2349,Savannas,Mixed Forest
+4,10,2235,Deciduous Broadleaf Forest,Grasslands
+12,10,1953,Croplands,Grasslands
+4,8,1654,Deciduous Broadleaf Forest,Woody Savannas
+9,8,1598,Savannas,Woody Savannas
+4,5,1323,Deciduous Broadleaf Forest,Mixed Forest
+12,12,1291,Croplands,Croplands
+10,12,1259,Grasslands,Croplands
+5,8,1094,Mixed Forest,Woody Savannas
+17,17,939,Water,Water
+8,4,873,Woody Savannas,Deciduous Broadleaf Forest
+5,2,721,Mixed Forest,Evergreen Broadleaf Forest
+2,9,678,Evergreen Broadleaf Forest,Savannas
+8,2,605,Woody Savannas,Evergreen Broadleaf Forest
+2,8,523,Evergreen Broadleaf Forest,Woody Savannas
+10,4,363,Grasslands,Deciduous Broadleaf Forest
+5,4,342,Mixed Forest,Deciduous Broadleaf Forest
+12,9,320,Croplands,Savannas
+11,11,315,Permanent Wetlands,Permanent Wetlands
+4,2,300,Deciduous Broadleaf Forest,Evergreen Broadleaf Forest
+2,4,264,Evergreen Broadleaf Forest,Deciduous Broadleaf Forest
+9,12,122,Savannas,Croplands
+10,8,118,Grasslands,Woody Savannas
+9,2,105,Savannas,Evergreen Broadleaf Forest
+10,11,84,Grasslands,Permanent Wetlands
+8,10,65,Woody Savannas,Grasslands
+13,13,49,Urban,Urban
+14,14,42,Cropland Mosaic,Cropland Mosaic
+2,5,42,Evergreen Broadleaf Forest,Mixed Forest
+12,14,36,Croplands,Cropland Mosaic
+11,10,26,Permanent Wetlands,Grasslands
+17,16,24,Water,Barren
+10,2,20,Grasslands,Evergreen Broadleaf Forest
+16,16,20,Barren,Barren
+17,10,17,Water,Grasslands
+12,4,17,Croplands,Deciduous Broadleaf Forest
+17,11,15,Water,Permanent Wetlands
+14,9,10,Cropland Mosaic,Savannas
+8,12,8,Woody Savannas,Croplands
+10,5,8,Grasslands,Mixed Forest
+6,10,7,Closed Shrublands,Grasslands
+11,9,6,Permanent Wetlands,Savannas
+14,10,6,Cropland Mosaic,Grasslands
+11,16,5,Permanent Wetlands,Barren
+16,10,5,Barren,Grasslands
+4,12,5,Deciduous Broadleaf Forest,Croplands
+14,12,4,Cropland Mosaic,Croplands
+9,14,4,Savannas,Cropland Mosaic
+9,11,4,Savannas,Permanent Wetlands
+12,8,3,Croplands,Woody Savannas
+11,17,3,Permanent Wetlands,Water
+2,10,3,Evergreen Broadleaf Forest,Grasslands
+16,17,3,Barren,Water
+10,17,3,Grasslands,Water
+5,10,2,Mixed Forest,Grasslands
+13,9,1,Urban,Savannas
+10,16,1,Grasslands,Barren
+10,14,1,Grasslands,Cropland Mosaic
+9,13,1,Savannas,Urban
